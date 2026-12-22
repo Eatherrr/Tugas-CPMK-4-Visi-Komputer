@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Model weights (tidak di-commit sesuai ketentuan tugas)
+*.pth
+*.pt
+*.onnx
+*.ckpt
+*.safetensors
+weights/
+models/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Temporary / smoke test outputs
+_smoke_test_tmp/

@@ -1,0 +1,58 @@
+{
+  "cases": [
+    {
+      "id": "kasus_01_tepi_halus_rambut",
+      "fg": "raw/foto_01_fg_rambut.jpg",
+      "bg": "raw/foto_06_bg_its_siang.jpg",
+      "trimap": "trimaps/foto_01_fg_rambut_trimap.png",
+      "reference": "reference/ref_01_lokasi_target.jpg",
+      "scale": 0.75,
+      "center_xy": [0.5, 0.58],
+      "tags": ["tepi_halus", "beda_cahaya"]
+    },
+    {
+      "id": "kasus_02_tepi_halus_daun",
+      "fg": "raw/foto_02_fg_daun.jpg",
+      "bg": "raw/foto_07_bg_its_sore.jpg",
+      "trimap": "trimaps/foto_02_fg_daun_trimap.png",
+      "reference": "",
+      "scale": 0.65,
+      "center_xy": [0.55, 0.6],
+      "tags": ["tepi_halus"]
+    },
+    {
+      "id": "kasus_03_beda_cahaya_indoor_outdoor",
+      "fg": "raw/foto_03_fg_indoor.jpg",
+      "bg": "raw/foto_08_bg_outdoor.jpg",
+      "trimap": "trimaps/foto_03_fg_indoor_trimap.png",
+      "reference": "",
+      "scale": 0.7,
+      "center_xy": [0.5, 0.55],
+      "tags": ["beda_cahaya"]
+    },
+    {
+      "id": "kasus_04_beda_cahaya_siang_malam",
+      "fg": "raw/foto_04_fg_siang.jpg",
+      "bg": "raw/foto_09_bg_malam.jpg",
+      "trimap": "trimaps/foto_04_fg_siang_trimap.png",
+      "reference": "",
+      "scale": 0.7,
+      "center_xy": [0.5, 0.55],
+      "tags": ["beda_cahaya"]
+    }
+  ],
+  "gt_crops": [
+    {
+      "id": "crop_01_rambut_200x200",
+      "image": "gt_crops/crop_01_img.png",
+      "trimap": "gt_crops/crop_01_trimap.png",
+      "gt_alpha": "gt_crops/crop_01_gt_alpha.png"
+    },
+    {
+      "id": "crop_02_daun_200x200",
+      "image": "gt_crops/crop_02_img.png",
+      "trimap": "gt_crops/crop_02_trimap.png",
+      "gt_alpha": "gt_crops/crop_02_gt_alpha.png"
+    }
+  ]
+}
