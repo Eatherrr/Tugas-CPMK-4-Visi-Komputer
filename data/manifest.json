@@ -1,0 +1,68 @@
+{
+  "cases": [
+    {
+      "id": "kasus_01_mug_di_meja_ref",
+      "fg": "raw/foto_04_fg_mug.jpg",
+      "bg": "raw/foto_05_bg_meja_jendela.jpg",
+      "trimap": "trimaps/foto_04_fg_mug_trimap.png",
+      "reference": "reference/ref_01_mug_di_meja.jpg",
+      "scale": 0.33,
+      "center_xy": [0.55, 0.52],
+      "tags": ["acuan_gt"]
+    },
+    {
+      "id": "kasus_02_beanie_tepi_halus",
+      "fg": "raw/foto_01_fg_beanie.jpg",
+      "bg": "raw/foto_07_bg_hangat.jpg",
+      "trimap": "trimaps/foto_01_fg_beanie_trimap.png",
+      "reference": "",
+      "scale": 0.55,
+      "center_xy": [0.5, 0.65],
+      "tags": ["tepi_halus", "beda_cahaya"]
+    },
+    {
+      "id": "kasus_03_sapulidi_tepi_halus",
+      "fg": "raw/foto_02_fg_sapulidi.jpg",
+      "bg": "raw/foto_08_bg_gelap.jpg",
+      "trimap": "trimaps/foto_02_fg_sapulidi_trimap.png",
+      "reference": "",
+      "scale": 0.65,
+      "center_xy": [0.52, 0.55],
+      "tags": ["tepi_halus", "beda_cahaya"]
+    },
+    {
+      "id": "kasus_04_tisu_tepi_halus",
+      "fg": "raw/foto_03_fg_tisu.jpg",
+      "bg": "raw/foto_10_bg_motif_koi.jpg",
+      "trimap": "trimaps/foto_03_fg_tisu_trimap.png",
+      "reference": "",
+      "scale": 0.55,
+      "center_xy": [0.5, 0.5],
+      "tags": ["tepi_halus"]
+    },
+    {
+      "id": "kasus_05_botol_transparan",
+      "fg": "raw/foto_06_fg_botol.jpg",
+      "bg": "raw/foto_07_bg_hangat.jpg",
+      "trimap": "trimaps/foto_06_fg_botol_trimap.png",
+      "reference": "",
+      "scale": 0.55,
+      "center_xy": [0.52, 0.58],
+      "tags": ["transparan", "beda_cahaya"]
+    }
+  ],
+  "gt_crops": [
+    {
+      "id": "crop_01_beanie_200x200",
+      "image": "gt_crops/crop_01_beanie_img.png",
+      "trimap": "gt_crops/crop_01_beanie_trimap.png",
+      "gt_alpha": "gt_crops/crop_01_beanie_gt.png"
+    },
+    {
+      "id": "crop_02_tisu_200x200",
+      "image": "gt_crops/crop_02_tisu_img.png",
+      "trimap": "gt_crops/crop_02_tisu_trimap.png",
+      "gt_alpha": "gt_crops/crop_02_tisu_gt.png"
+    }
+  ]
+}
