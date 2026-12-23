@@ -17,7 +17,8 @@ import cv2
 import matplotlib
 import numpy as np
 
-matplotlib.use("Agg")
+if "inline" not in matplotlib.get_backend().lower():
+    matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 

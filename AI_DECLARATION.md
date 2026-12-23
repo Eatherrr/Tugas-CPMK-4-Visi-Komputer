@@ -15,5 +15,5 @@
 ## Contoh Saran AI yang Salah atau Kurang Tepat
 
 1. **Saran AI yang salah atau kurang tepat**: AI sempat menyarankan memakai *beanie* rajut sebagai objek utama untuk foto acuan Ground Truth (`kasus_01`), padahal kain yang lentur mudah berubah lipatan dan siluetnya setiap kali ditaruh ulang sehingga sulit dicocokkan piksel per piksel terhadap foto *foreground*.
-2. **Cara mendeteksi**: Membandingkan bentuk fisik objek saat persiapan foto acuan—siluet kain rajut gampang bergeser dibanding benda kaku, padahal evaluasi PSNR/SSIM butuh bentuk dan posisi yang konsisten.
+2. **Cara mendeteksi**: Membandingkan bentuk fisik objek saat persiapan foto acuan, karena siluet kain rajut gampang bergeser dibanding benda kaku, padahal evaluasi PSNR/SSIM butuh bentuk dan posisi yang konsisten.
 3. **Cara memperbaiki**: Mengganti objek acuan Ground Truth menjadi satu benda kaku (**mug kuning**, `foto_09_ref_mug_di_meja.jpg`) supaya siluet dan skalanya lebih stabil saat dibandingkan dengan hasil komposit.

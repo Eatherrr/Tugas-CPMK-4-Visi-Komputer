@@ -1,0 +1,7 @@
+case_id,kasus,alpha_feather,alpha_feather_harm,poisson_normal,poisson_normal_harm,total_responden,pemenang
+kasus_01_mug_di_meja_ref,Kasus 1 (Mug),5,4,0,2,11,Alpha Feather (5/11)
+kasus_02_beanie_tepi_halus,Kasus 2 (Beanie),9,1,1,0,11,Alpha Feather (9/11)
+kasus_03_sapulidi_tepi_halus,Kasus 3 (Sapu Lidi),4,1,2,4,11,Seri: Alpha Feather & Poisson + Harm Lab (4/11)
+kasus_04_tisu_tepi_halus,Kasus 4 (Tisu),3,2,5,1,11,Poisson NORMAL_CLONE (5/11)
+kasus_05_botol_transparan,Kasus 5 (Botol),2,1,4,4,11,Seri: Poisson NORMAL_CLONE & Poisson + Harm Lab (4/11)
+TOTAL,Total (55 suara),23,9,12,11,55,Alpha Feather (23/55)

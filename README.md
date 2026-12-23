@@ -40,7 +40,7 @@ Ringkasan metode yang dikerjakan di repo ini:
 ├── tools/
 │   └── create_trimap.py      # Tool kuas interaktif (OpenCV) untuk gambar trimap sendiri
 ├── run_all.py                # Satu perintah untuk mereproduksi semua tabel dan gambar
-├── demo.py                   # CLI khusus live demo unseen input
+├── demo.ipynb                # Notebook interaktif untuk live demo dan video demo
 ├── HIPOTESIS.md              # Hipotesis sebelum eksperimen (dan tempat perbandingan hasil)
 ├── LOGBOOK.md                # Catatan progres pengerjaan
 ├── AI_DECLARATION.md         # Deklarasi penggunaan AI
@@ -90,19 +90,14 @@ python -m src.exif_check
 
 ### C. Live Demo Unseen Input
 
-Script `demo.py` disiapkan untuk demo langsung dengan citra dan trimap/mask baru dari dosen:
+Demo dijalankan secara interaktif lewat notebook **`demo.ipynb`**. Di Cell Konfigurasi, kamu bisa langsung isi path `FG_PATH`, `BG_PATH`, `TRIMAP_PATH` atau set `USE_FILE_PICKER = True` untuk memilih 3 file foto dan mask lewat File Explorer, lalu **Run All** agar semua hasil tampil langsung inline.
 
-```bash
-python demo.py --fg path/ke/fg.jpg --bg path/ke/bg.jpg --trimap path/ke/trimap.png --feather-radius 5 --harmonize-strength 0.8
-```
-
-Parameter yang bisa langsung diubah saat demo:
-- `--method`: `alpha`, `poisson`, atau `both`
-- `--feather-radius`: radius Gaussian blur pada alpha matte (piksel)
-- `--harmonize` / `--no-harmonize` dan `--harmonize-strength`: aktifkan dan atur kekuatan harmonization Lab (0.0 sampai 1.0)
-- `--eps`: nilai regularisasi Closed-Form Matting (default `1e-7`)
-- `--dilate`: pelebaran mask Poisson dalam piksel (default `2`)
-- `--auto-trimap-band`: otomatis membuat pita unknown kalau input dari dosen berupa mask biner 0/255
+Parameter yang bisa langsung diubah saat demo di `demo.ipynb`:
+- `FEATHER_RADIUS`: radius Gaussian blur pada alpha matte (piksel)
+- `HARMONIZE` dan `HARMONIZE_STRENGTH`: aktifkan dan atur kekuatan harmonization Lab (0.0 sampai 1.0)
+- `EPS`: nilai regularisasi Closed-Form Matting (default `1e-7`)
+- `DILATE_PX`: pelebaran mask Poisson dalam piksel (default `2`)
+- `AUTO_TRIMAP_BAND`: otomatis membuat pita unknown kalau input dari dosen berupa mask biner 0/255
 
 ## 5. Pernyataan Izin Foto dan Catatan Pengambilan Data
 
